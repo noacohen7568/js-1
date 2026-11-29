@@ -1,4 +1,6 @@
-// ג שלב 1 - משחק ניחושים בסיבוב יחיד
+// ג שלב 2 - לולאה חיצונית למשחק חוזר
+let playAgain = true;
+while (playAgain) {
     const secret = Math.floor(Math.random() * 20) + 1;
     let guesses = 0;
     let won = false;
@@ -36,3 +38,5 @@
         alert(message);
         console.log(message);
     }
+    playAgain = confirm("לשחק שוב?");
+}
