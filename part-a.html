@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>תרגיל JavaScript 1 חלק א</title>
     <script>
+/*
 // א1 - כרטיס ביקור
 const fullName = "נועה כהן";
 let age = 18;
@@ -16,6 +17,20 @@ age = age + 1;
 console.log(`בשנה הבאה אהיה בת ${age}.`);
 // ניסיון לשנות fullName גורם ל-TypeError כי הוא הוגדר עם const.
 // השורה שמשנה אותו אינה נשארת בקוד הפעיל.
+*/
+
+// א2 - טיפוסים והמרות
+// ההערות הן תחזיות לדוגמה לבדיקה מול התוצאה בקונסולה.
+console.log(typeof 42);        // תחזית: number
+console.log(typeof 3.14);      // תחזית: number
+console.log(typeof "שלום");    // תחזית: string
+console.log(typeof true);      // תחזית: boolean
+console.log(typeof undefined); // תחזית: undefined
+console.log(typeof null);      // תחזית: object - התנהגות היסטורית של JavaScript
+console.log("5" + 3);          // תחזית: "53" - חיבור למחרוזת
+console.log("5" - 3);          // תחזית: 2 - המרה למספר
+console.log("5" * "2");        // תחזית: 10
+console.log(7 / 2);            // תחזית: 3.5
     </script>
 </head>
 <body>
