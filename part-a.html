@@ -19,6 +19,7 @@ console.log(`בשנה הבאה אהיה בת ${age}.`);
 // השורה שמשנה אותו אינה נשארת בקוד הפעיל.
 */
 
+/*
 // א2 - טיפוסים והמרות
 // ההערות הן תחזיות לדוגמה לבדיקה מול התוצאה בקונסולה.
 console.log(typeof 42);        // תחזית: number
@@ -31,6 +32,28 @@ console.log("5" + 3);          // תחזית: "53" - חיבור למחרוזת
 console.log("5" - 3);          // תחזית: 2 - המרה למספר
 console.log("5" * "2");        // תחזית: 10
 console.log(7 / 2);            // תחזית: 3.5
+*/
+
+// א3 - השוואות וערכים אמיתיים ושקריים
+// ההערות הן תחזיות לדוגמה לבדיקה מול התוצאה בקונסולה.
+console.log(5 == "5");             // תחזית: true
+console.log(5 === "5");            // תחזית: false
+console.log(0 == false);           // תחזית: true
+console.log(0 === false);          // תחזית: false
+console.log(null == undefined);    // תחזית: true
+console.log(null === undefined);   // תחזית: false
+console.log(NaN === NaN);          // תחזית: false
+console.log("a" === "a");          // תחזית: true
+
+console.log(Boolean(0));           // תחזית: false
+console.log(Boolean(""));          // תחזית: false
+console.log(Boolean("0"));         // תחזית: true
+console.log(Boolean([]));          // תחזית: true
+console.log(Boolean(null));        // תחזית: false
+console.log(Boolean(undefined));   // תחזית: false
+console.log(Boolean("false"));     // תחזית: true
+console.log(Boolean(-1));          // תחזית: true
+// עדיף להשתמש ב-=== כשנרצה להשוות גם את הטיפוס וגם את הערך, ללא המרה אוטומטית.
     </script>
 </head>
 <body>
